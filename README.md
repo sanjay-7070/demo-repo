@@ -2,6 +2,10 @@
 
 some descriptions!
 
-##Sub-Header
+## Sub-Header
 
 ey hey
+
+## local development
+
+1. Open index.html
